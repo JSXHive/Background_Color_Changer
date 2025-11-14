@@ -1,43 +1,60 @@
-Background Color Changer 🎨
+# 🎨 Background Color Changer
 
-A simple and interactive React app built using Vite that allows users to change the background color of the screen with a single click. This project is perfect for practicing React state management using the useState hook.
+A simple and interactive React app built using **Vite** that allows users to change the background color of the screen with a single click.
+This project is perfect for practicing React state management using the **useState** hook.
 
-🚀 Features
+---
 
-Change background color with one click
+## 🚀 Features
 
-Smooth color transition
+* Change background color with one click
+* Smooth color transitions
+* Built using React + Vite
+* Minimal, fast, and responsive UI
+* Styled with Tailwind CSS
 
-Built using React + Vite
+---
 
-Minimal, fast, and responsive UI
+## 🛠️ Tech Stack
 
-Tailwind CSS for styling
+* **React**
+* **Vite**
+* **JavaScript (ES6+)**
+* **Tailwind CSS**
 
-🛠️ Tech Stack
+---
 
-React
+## 📦 How to Run the Project
 
-Vite
+### 1. Clone the repository
 
-JavaScript (ES6+)
-
-Tailwind CSS
-
-📦 How to Run the Project
-1. Clone the repository
+```bash
 git clone https://github.com/SharvariKarmalkar/Background_Color_Changer.git
+```
 
-2. Move into the project folder
+### 2. Move into the project folder
+
+```bash
 cd Background_Color_Changer
+```
 
-3. Install dependencies
+### 3. Install dependencies
+
+```bash
 npm install
+```
 
-4. Start the development server
+### 4. Start the development server
+
+```bash
 npm run dev
+```
 
-📁 Project Structure
+---
+
+## 📁 Project Structure
+
+```
 │── index.html
 │── package.json
 │── vite.config.js
@@ -49,14 +66,24 @@ npm run dev
     ├── App.jsx
     ├── main.jsx
     ├── index.css
+```
 
-🎯 How It Works
+---
 
-The app uses the useState hook to store the current background color.
-Each button changes the state → React updates the page instantly.
+## 🎯 How It Works
 
+The app uses the **useState** hook to store the current background color.
+Each button updates the state → React automatically refreshes the UI.
+
+```jsx
 const [color, setColor] = useState("white");
+```
 
-📜 License
+---
+
+## 📜 License
 
 This project is open-source and free to use.
+
+---
+
