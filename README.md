@@ -60,22 +60,44 @@ npm run dev
 │── vite.config.js
 │── eslint.config.js
 │── .gitignore
+│── public/
 └── src/
     ├── App.jsx
     ├── main.jsx
     ├── index.css
+└── screenshots/
+    ├── default.png
+    ├── pink.png
+    └── purple.png
 ```
+
+---
+
+## 🖼️ Screenshots
+
+### Default Background
+
+![Default Screen](./screenshots/default.png)
+
+### After Changing Color
+
+**Pink Background**
+![Pink Screen](./screenshots/pink.png)
+
+**Purple Background**
+![Purple Screen](./screenshots/purple.png)
 
 ---
 
 ## 🎯 How It Works
 
-The app uses the **useState** hook to store and update the background color dynamically.
-Each button updates the state, and React re-renders the UI instantly.
+The app uses the **useState** hook to dynamically update the background color:
 
 ```jsx
 const [color, setColor] = useState("white");
 ```
+
+Each button updates the color using `setColor()`, causing React to instantly re-render the UI with the new background.
 
 ---
 
@@ -84,4 +106,3 @@ const [color, setColor] = useState("white");
 This project is open-source and free to use.
 
 ---
-
