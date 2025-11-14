@@ -11,7 +11,7 @@ This project is perfect for practicing React state management using the **useSta
 * Smooth color transitions
 * Built using React + Vite
 * Minimal, fast, and responsive UI
-* Styled with Tailwind CSS
+* Styled using Tailwind CSS
 
 ---
 
@@ -60,8 +60,6 @@ npm run dev
 │── vite.config.js
 │── eslint.config.js
 │── .gitignore
-│── public/
-│   └── vite.svg (optional)
 └── src/
     ├── App.jsx
     ├── main.jsx
@@ -72,8 +70,8 @@ npm run dev
 
 ## 🎯 How It Works
 
-The app uses the **useState** hook to store the current background color.
-Each button updates the state → React automatically refreshes the UI.
+The app uses the **useState** hook to store and update the background color dynamically.
+Each button updates the state, and React re-renders the UI instantly.
 
 ```jsx
 const [color, setColor] = useState("white");
